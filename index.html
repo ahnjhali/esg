@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anjali Tripathi – CV</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap');
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Inter',sans-serif;font-size:8.4pt;color:#1c1c1c;background:#f4f4f0;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+
+.sheet{width:210mm;margin:8mm auto;background:#fff;box-shadow:0 4px 40px rgba(0,0,0,0.13);display:flex;min-height:297mm;}
+
+/* LEFT SIDEBAR */
+.sidebar{width:62mm;background:#142b1e;padding:0;flex-shrink:0;display:flex;flex-direction:column;}
+.sb-top{padding:14mm 9mm 10mm 9mm;}
+.sb-name{font-family:'Cormorant Garamond',serif;font-size:22pt;font-weight:300;color:#ffffff;line-height:1.1;letter-spacing:1px;}
+.sb-name b{font-weight:500;display:block;}
+.sb-pronoun{font-size:6.5pt;color:#7ab08a;letter-spacing:2px;text-transform:uppercase;margin-top:5px;}
+.sb-tagline{font-family:'Cormorant Garamond',serif;font-size:8.5pt;font-style:italic;color:#a8c8b0;margin-top:8px;line-height:1.55;border-top:0.5px solid rgba(255,255,255,0.12);padding-top:8px;}
+
+.sb-divider{height:0.5px;background:rgba(255,255,255,0.1);margin:0 9mm;}
+
+.sb-section{padding:9px 9mm;}
+.sb-sec-title{font-size:6pt;font-weight:600;color:#7ab08a;text-transform:uppercase;letter-spacing:2.5px;margin-bottom:7px;}
+
+/* contact items */
+.ci{display:flex;align-items:flex-start;gap:7px;margin-bottom:6px;}
+.ci-icon{width:14px;height:14px;flex-shrink:0;margin-top:1px;opacity:0.8;}
+.ci-text{font-size:7.5pt;color:#d0e8d8;line-height:1.45;word-break:break-all;}
+.ci-text a{color:#a8c8b0;text-decoration:none;}
+.ci-text a:hover{color:#fff;}
+.ci-label{font-size:6pt;color:#7ab08a;text-transform:uppercase;letter-spacing:1px;display:block;margin-bottom:1px;}
+
+/* skills */
+.sk-item{margin-bottom:6px;}
+.sk-name{font-size:7.5pt;color:#d0e8d8;font-weight:400;margin-bottom:3px;}
+.sk-bar{height:2px;background:rgba(255,255,255,0.1);border-radius:2px;}
+.sk-fill{height:2px;background:linear-gradient(90deg,#4a7a5a,#a8c8b0);border-radius:2px;}
+
+/* keyword tags sidebar */
+.sb-tags{display:flex;flex-wrap:wrap;gap:4px;}
+.sb-tag{font-size:6.5pt;color:#a8c8b0;border:0.5px solid rgba(168,200,176,0.4);border-radius:2px;padding:2px 5px;line-height:1.3;}
+
+/* cert mini list */
+.cert-mini{list-style:none;}
+.cert-mini li{font-size:7.3pt;color:#c0dcc8;padding:3px 0;border-bottom:0.5px solid rgba(255,255,255,0.06);line-height:1.4;}
+.cert-mini li span{display:block;font-size:6.3pt;color:#7ab08a;margin-top:1px;}
+
+.sb-fill{flex:1;}
+
+.sb-bottom{padding:9px 9mm 12mm;border-top:0.5px solid rgba(255,255,255,0.1);}
+.ref-text{font-size:7pt;color:#a8c8b0;font-style:italic;line-height:1.5;}
+
+/* RIGHT MAIN */
+.main{flex:1;padding:14mm 13mm 10mm 12mm;display:flex;flex-direction:column;}
+
+/* section */
+.sec{margin-bottom:11px;}
+.sec-hd{display:flex;align-items:center;gap:8px;margin-bottom:7px;}
+.sec-lbl{font-size:7pt;font-weight:600;color:#142b1e;text-transform:uppercase;letter-spacing:2.8px;white-space:nowrap;}
+.sec-rule{flex:1;height:0.5px;background:linear-gradient(90deg,#4a7a5a 0%,rgba(74,122,90,0.1) 100%);}
+
+/* profile */
+.profile-p{font-size:8.3pt;color:#2a2a2a;line-height:1.72;text-align:justify;font-weight:300;}
+.profile-p strong{font-weight:500;color:#142b1e;}
+
+/* entry */
+.entry{margin-bottom:8px;padding-left:9px;border-left:1.5px solid #d0e8d5;position:relative;}
+.entry::before{content:'';position:absolute;left:-4px;top:5px;width:6px;height:6px;border-radius:50%;background:#4a7a5a;border:1.5px solid #fff;box-shadow:0 0 0 1px #4a7a5a;}
+.e-hdr{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:3px;}
+.e-role{font-family:'Cormorant Garamond',serif;font-size:11.5pt;font-weight:500;color:#142b1e;line-height:1.2;}
+.e-date{font-size:7pt;color:#4a7a5a;font-weight:500;background:#f0f7f2;padding:2px 7px;border-radius:2px;white-space:nowrap;}
+.e-org{font-size:8pt;color:#3a5a4a;font-weight:500;margin:2px 0 3px;}
+.e-org em{color:#999;font-weight:300;font-style:italic;font-size:7.5pt;}
+
+ul.b{list-style:none;padding:0;margin-top:2px;}
+ul.b li{font-size:8.2pt;color:#2a2a2a;padding-left:11px;position:relative;margin-bottom:2px;line-height:1.52;font-weight:300;}
+ul.b li::before{content:'◆';position:absolute;left:0;color:#4a7a5a;font-size:5pt;top:3.5px;}
+ul.b li strong{font-weight:500;color:#142b1e;}
+
+/* dissertation */
+.diss{background:#f6fbf7;border:0.5px solid #c0dcc8;border-left:2.5px solid #142b1e;border-radius:0 3px 3px 0;padding:7px 10px;margin-top:5px;}
+.diss-lbl{font-size:6.3pt;font-weight:600;color:#142b1e;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:3px;}
+.diss-t{font-family:'Cormorant Garamond',serif;font-size:9.5pt;font-style:italic;color:#1c1c1c;line-height:1.52;}
+.diss-m{font-size:7pt;color:#666;margin-top:3px;display:flex;flex-wrap:wrap;gap:10px;}
+.diss-m span{display:flex;align-items:center;gap:3px;}
+.diss-m span::before{content:'▸';color:#4a7a5a;font-size:6.5pt;}
+
+/* grade */
+.gp{display:inline-block;background:#142b1e;color:#fff;border-radius:2px;padding:1px 6px;font-size:6.8pt;font-weight:500;margin-left:6px;vertical-align:middle;}
+
+/* cert table */
+.ct{width:100%;border-collapse:collapse;font-size:7.5pt;}
+.ct thead tr{background:#142b1e;}
+.ct thead th{color:#d0e8d8;padding:5px 8px;text-align:left;font-weight:500;font-size:6.8pt;letter-spacing:0.8px;text-transform:uppercase;}
+.ct tbody tr:nth-child(even){background:#f6fbf7;}
+.ct td{padding:4px 8px;border-bottom:0.5px solid #ddeae0;vertical-align:middle;color:#222;line-height:1.4;}
+.ct td:first-child{font-weight:500;color:#142b1e;}
+.ct td:nth-child(2){color:#666;font-style:italic;font-size:7pt;}
+.cbadge{display:inline-block;background:#e6f2e9;color:#142b1e;border:0.5px solid #b0d4bb;border-radius:2px;padding:1px 4px;font-size:6.3pt;font-weight:500;margin:1px 1px;white-space:nowrap;}
+
+/* two col */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;}
+
+/* footer */
+.cv-footer{margin-top:auto;padding-top:8px;border-top:0.5px solid #d0e8d5;display:flex;justify-content:space-between;align-items:center;}
+.cv-footer span{font-size:7pt;color:#999;font-style:italic;}
+.cv-footer a{font-size:7pt;color:#4a7a5a;text-decoration:none;}
+
+/* download */
+#dl-bar{text-align:center;padding:10px 0 4px;background:#f4f4f0;}
+#dl-btn{font-family:'Inter',sans-serif;font-size:8pt;font-weight:500;color:#fff;background:#142b1e;border:none;padding:9px 28px;border-radius:3px;cursor:pointer;letter-spacing:1px;text-transform:uppercase;}
+#dl-btn:hover{background:#4a7a5a;}
+#dl-btn:disabled{background:#aaa;cursor:not-allowed;}
+#dl-status{font-size:7.5pt;color:#4a7a5a;margin-top:5px;min-height:14px;font-family:'Inter',sans-serif;}
+@media print{#dl-bar{display:none;}body{background:#fff;}.sheet{box-shadow:none;margin:0;}}
+</style>
+</head>
+<body>
+
+<div class="sheet">
+<!-- ══════════════ SIDEBAR ══════════════ -->
+<div class="sidebar">
+  <div class="sb-top">
+    <div class="sb-name">Anjali<b>Tripathi</b></div>
+    <div class="sb-pronoun">She · Her</div>
+    <div class="sb-tagline">ESG &amp; Sustainability · Climate Policy · Conflict, Governance &amp; Development</div>
+  </div>
+
+  <div class="sb-divider"></div>
+
+  <!-- CONTACT -->
+  <div class="sb-section">
+    <div class="sb-sec-title">Contact</div>
+
+    <div class="ci">
+      <svg class="ci-icon" viewBox="0 0 16 16" fill="none"><rect x="1" y="3" width="14" height="10" rx="1.5" stroke="#7ab08a" stroke-width="1.2"/><path d="M1 5l7 5 7-5" stroke="#7ab08a" stroke-width="1.2"/></svg>
+      <div class="ci-text"><span class="ci-label">Email</span><a href="mailto:ahnjhali@gmail.com">ahnjhali@gmail.com</a></div>
+    </div>
+
+    <div class="ci">
+      <svg class="ci-icon" viewBox="0 0 16 16" fill="none"><path d="M3 2h2.5l1 3.5-1.5 1a8 8 0 003.5 3.5l1-1.5L13 9.5V12a1 1 0 01-1 1C5.4 13 2 7.6 2 4a2 2 0 011-2z" stroke="#7ab08a" stroke-width="1.2"/></svg>
+      <div class="ci-text"><span class="ci-label">Phone</span>+91 9773861423</div>
+    </div>
+
+    <div class="ci">
+      <svg class="ci-icon" viewBox="0 0 16 16" fill="none"><path d="M8 1.5A4.5 4.5 0 018 10.5M8 1.5A4.5 4.5 0 018 10.5M8 1.5C6 1.5 4.5 4.5 4.5 8s1.5 6.5 3.5 6.5M8 1.5c2 0 3.5 3 3.5 6.5S10 14.5 8 14.5M1.5 8h13" stroke="#7ab08a" stroke-width="1.1"/><circle cx="8" cy="8" r="6.5" stroke="#7ab08a" stroke-width="1.1"/></svg>
+      <div class="ci-text"><span class="ci-label">Portfolio</span><a href="https://quiet-buzzard.super.site/">quiet-buzzard.super.site</a></div>
+    </div>
+
+    <div class="ci">
+      <svg class="ci-icon" viewBox="0 0 16 16" fill="none"><rect x="1.5" y="1.5" width="13" height="13" rx="2" stroke="#7ab08a" stroke-width="1.2"/><path d="M4.5 6.5v5M4.5 4.5v.5M7 6.5v5M7 8.5c0-1.1.9-2 2-2s2 .9 2 2v3" stroke="#7ab08a" stroke-width="1.1" stroke-linecap="round"/></svg>
+      <div class="ci-text"><span class="ci-label">LinkedIn</span><a href="https://www.linkedin.com/in/anjalitripathi1304/">in/anjalitripathi1304</a></div>
+    </div>
+
+    <div class="ci">
+      <svg class="ci-icon" viewBox="0 0 16 16" fill="none"><path d="M8 1.5C5.5 1.5 3.5 3.5 3.5 6c0 3.5 4.5 8.5 4.5 8.5s4.5-5 4.5-8.5c0-2.5-2-4.5-4.5-4.5z" stroke="#7ab08a" stroke-width="1.2"/><circle cx="8" cy="6" r="1.5" stroke="#7ab08a" stroke-width="1.1"/></svg>
+      <div class="ci-text"><span class="ci-label">Location</span>New Delhi, India</div>
+    </div>
+  </div>
+
+  <div class="sb-divider"></div>
+
+  <!-- EXPERTISE TAGS -->
+  <div class="sb-section">
+    <div class="sb-sec-title">Expertise</div>
+    <div class="sb-tags">
+      <div class="sb-tag">ESG Reporting</div>
+      <div class="sb-tag">BRSR · GRI</div>
+      <div class="sb-tag">TCFD · SASB</div>
+      <div class="sb-tag">Net-Zero</div>
+      <div class="sb-tag">Climate Risk</div>
+      <div class="sb-tag">CSR Strategy</div>
+      <div class="sb-tag">SDG Mapping</div>
+      <div class="sb-tag">Political Risk</div>
+      <div class="sb-tag">Materiality</div>
+      <div class="sb-tag">Policy Analysis</div>
+      <div class="sb-tag">Stakeholder Eng.</div>
+      <div class="sb-tag">OSINT Research</div>
+      <div class="sb-tag">Scenario Building</div>
+      <div class="sb-tag">Strategic Foresight</div>
+    </div>
+  </div>
+
+  <div class="sb-divider"></div>
+
+  <!-- TOOLS -->
+  <div class="sb-section">
+    <div class="sb-sec-title">Tools &amp; Methods</div>
+    <div class="sk-item"><div class="sk-name">MS Excel </div><div class="sk-bar"><div class="sk-fill" style="width:88%"></div></div></div>
+    <div class="sk-item"><div class="sk-name">Power BI · Notion</div><div class="sk-bar"><div class="sk-fill" style="width:65%"></div></div></div>
+    <div class="sk-item"><div class="sk-name">Quantitative Research</div><div class="sk-bar"><div class="sk-fill" style="width:80%"></div></div></div>
+    <div class="sk-item"><div class="sk-name">Policy Brief Writing</div><div class="sk-bar"><div class="sk-fill" style="width:90%"></div></div></div>
+    <div class="sk-item"><div class="sk-name">Canva · Visual Comm.</div><div class="sk-bar"><div class="sk-fill" style="width:85%"></div></div></div>
+    <div class="sk-item"><div class="sk-name">Qualitative Research</div><div class="sk-bar"><div class="sk-fill" style="width:92%"></div></div></div>
+    <div class="sk-item"><div class="sk-name">Google Workspace</div><div class="sk-bar"><div class="sk-fill" style="width:60%"></div></div></div>
+  </div>
+
+  <div class="sb-divider"></div>
+
+  <!-- LANGUAGES -->
+  <div class="sb-section">
+    <div class="sb-sec-title">Languages</div>
+    <div class="sk-item"><div class="sk-name">English — Full Professional</div><div class="sk-bar"><div class="sk-fill" style="width:95%"></div></div></div>
+    <div class="sk-item"><div class="sk-name">Hindi — Professional</div><div class="sk-bar"><div class="sk-fill" style="width:85%"></div></div></div>
+  </div>
+
+  <div class="sb-fill"></div>
+
+  <!-- REFERENCES -->
+  <div class="sb-bottom">
+    <div class="sb-sec-title" style="margin-bottom:5px;">References</div>
+    <div class="ref-text">Available upon request from academic supervisors, internship managers, and faculty at BHU &amp; University of Delhi.</div>
+  </div>
+</div>
+
+<!-- ══════════════ MAIN ══════════════ -->
+<div class="main">
+
+  <!-- PROFILE -->
+  <div class="sec">
+    <div class="sec-hd"><div class="sec-lbl">Professional Profile</div><div class="sec-rule"></div></div>
+    <p class="profile-p">Postgraduate analyst with an <strong>M.A. in Conflict Management &amp; Development (BHU, First Division with Distinction, CGPA 8.10/10)</strong> and a B.A. from the University of Delhi — specialising at the intersection of <strong>ESG governance, climate policy, political risk, and sustainable development</strong>. Certified across ESG, Net-Zero, and social impact frameworks by <strong>LinkedIn Learning, Skill India, Tata, BCG, and the UN</strong>. Conducted original primary field research at Rohingya refugee camps in Delhi, producing policy-grade insights on migration, gender, and state response. Brings a structured, evidence-driven analytical approach to translating complex geopolitical and environmental data into <strong>actionable ESG briefs, sustainability disclosures, and stakeholder narratives</strong>. Actively seeking roles in corporate sustainability, ESG reporting, climate risk, and CSR strategy.</p>
+  </div>
+
+  <!-- EDUCATION -->
+  <div class="sec">
+    <div class="sec-hd"><div class="sec-lbl">Education</div><div class="sec-rule"></div></div>
+
+    <div class="entry">
+      <div class="e-hdr">
+        <div class="e-role">M.A. — Conflict Management &amp; Development <span class="gp">CGPA 8.10 · Distinction</span></div>
+        <div class="e-date">Dec 2022 – Dec 2024</div>
+      </div>
+      <div class="e-org">Banaras Hindu University, Malaviya Centre for Peace Research <em>· Varanasi</em></div>
+      <ul class="b">
+        <li>Specialised in <strong>ESG-adjacent disciplines</strong>: International Conflict Resolution, Gender &amp; Development, Environmental Conflict, South Asian Security, and Development Policy — with consistent academic distinction (SGPAs: 7.40 → 8.80 → 9.00 → 9.00).</li>
+        <li>Trained in advanced research methodologies: OSINT, stakeholder analysis, political economy tools, PMESII-PT, PESTLE, scenario building, and comparative institutional frameworks.</li>
+      </ul>
+      <div class="diss">
+        <div class="diss-lbl">Dissertation · Primary Field Research</div>
+        <div class="diss-t">"The Era of the Homeless: A Perpetual Exodus — Mapping Gendered Trajectories in Post-Conflict Migration, India's Refugee Framework Gaps &amp; Policy Recommendations for Sustainable Integration"</div>
+        <div class="diss-m">
+          <span>Fieldwork: Rohingya camps, Delhi</span>
+          <span>Supervisor: Dr. Manoj Mishra, BHU</span>
+          <span>Focus: Migration · Gender · ESG Social Pillar · Policy Design</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="two" style="margin-top:2px;">
+      <div class="entry">
+        <div class="e-hdr">
+          <div class="e-role" style="font-size:10pt;">B.A. — Political Science &amp; History <span class="gp">7.455 · First Div.</span></div>
+          <div class="e-date">2019 – 2022</div>
+        </div>
+        <div class="e-org">Gargi College, University of Delhi <em>· New Delhi</em></div>
+        <ul class="b">
+          <li>IR, Conflict &amp; Peace Building, Public Policy, Comparative Governance, Indian Govt. &amp; Politics.</li>
+          <li>Editorial Board; Content Ambassador, Voices Magazine; Visual Designer, EcoBuzz.</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="e-hdr">
+          <div class="e-role" style="font-size:10pt;">CBSE XII — Humanities <span class="gp">92.00%</span></div>
+          <div class="e-date">2019</div>
+        </div>
+        <div class="e-org">Army Public School, Hisar</div>
+        <ul class="b">
+          <li>Political Science <strong>99%</strong> · English Core <strong>98%</strong> · Psychology 87% · History 80%</li>
+        </ul>
+        <div class="e-role" style="font-size:10pt;margin-top:5px;">CBSE X <span class="gp">CGPA 9.8 · Grade A All</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXPERIENCE -->
+  <div class="sec">
+    <div class="sec-hd"><div class="sec-lbl">Professional Experience</div><div class="sec-rule"></div></div>
+
+    <div class="entry">
+      <div class="e-hdr">
+        <div class="e-role">Research Analyst <em style="font-family:'Inter';font-size:8.5pt;font-weight:300;color:#777;">· Part-Time</em></div>
+        <div class="e-date">Aug – Sep 2022</div>
+      </div>
+      <div class="e-org">Tech4Planet Solutions Pvt. Ltd. <em>· Remote</em></div>
+      <ul class="b">
+        <li>Analysed <strong>public policy datasets and governance indicators</strong> to identify sustainability-linked trends for client decision-making, translating regulatory developments into actionable ESG-aligned recommendations.</li>
+        <li>Produced concise research summaries integrating legislative monitoring with strategic policy assessment for responsible business practice.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="e-hdr">
+        <div class="e-role">Research Intern</div>
+        <div class="e-date">Nov – Dec 2022</div>
+      </div>
+      <div class="e-org">Office of Durgesh Pathak, MLA <em>· New Delhi (Hybrid)</em></div>
+      <ul class="b">
+        <li>Conducted <strong>political risk analysis and voter demographics research</strong>; prepared structured policy documentation and maintained research databases ensuring analytical integrity.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="e-hdr">
+        <div class="e-role">Student Coordinator</div>
+        <div class="e-date">Sep 2021 – Apr 2022</div>
+      </div>
+      <div class="e-org">Navadrishti Association, Gargi College <em>· New Delhi</em></div>
+      <ul class="b">
+        <li>Coordinated institutional communications and academic events for inclusion-focused governance and social equity initiatives; facilitated cross-stakeholder collaboration.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="e-hdr">
+        <div class="e-role">Civil Services Examination Preparation <em style="font-family:'Inter';font-size:8.5pt;font-weight:300;color:#777;">· Self-Directed</em></div>
+        <div class="e-date">Jul 2024 – Mar 2026</div>
+      </div>
+      <div class="e-org">New Delhi</div>
+      <ul class="b">
+        <li>Built advanced competency in <strong>public policy, constitutional frameworks, international relations, and geopolitics</strong> through sustained engagement with policy documents, multilateral reports, and strategic studies literature — directly applicable to ESG advisory and consulting.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- CERTIFICATIONS -->
+  <div class="sec">
+    <div class="sec-hd"><div class="sec-lbl">Certifications &amp; Professional Development</div><div class="sec-rule"></div></div>
+    <table class="ct">
+      <thead>
+        <tr>
+          <th style="width:33%;">Certification</th>
+          <th style="width:23%;">Institution</th>
+          <th style="width:7%;">Year</th>
+          <th style="width:37%;">Competency Tags</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Introduction to ESG</td><td>LinkedIn Learning</td><td>2024</td><td><span class="cbadge">ESG Frameworks</span><span class="cbadge">Disclosure</span><span class="cbadge">Governance</span></td></tr>
+        <tr><td>Net Zero 101</td><td>Net Zero Cert. Programme</td><td>2026</td><td><span class="cbadge">Net-Zero</span><span class="cbadge">Decarbonisation</span><span class="cbadge">Climate Strategy</span></td></tr>
+        <tr><td>Sustainability &amp; Corporate ESG</td><td>Skill India / NSDC</td><td>2024</td><td><span class="cbadge">Corporate ESG</span><span class="cbadge">CSR</span><span class="cbadge">BRSR</span></td></tr>
+        <tr><td>TATA ESG Job Simulation</td><td>Tata Group / Forage</td><td>2026</td><td><span class="cbadge">ESG Analysis</span><span class="cbadge">Reporting</span><span class="cbadge">BRSR</span></td></tr>
+        <tr><td>BCG Social Impact Simulation</td><td>BCG / Forage</td><td>2026</td><td><span class="cbadge">Social Impact</span><span class="cbadge">ESG Consulting</span><span class="cbadge">Strategy</span></td></tr>
+        <tr><td>Climate Change Negotiations &amp; Health</td><td>UN CC:Learn</td><td>2021</td><td><span class="cbadge">Climate Policy</span><span class="cbadge">UNFCCC</span><span class="cbadge">SDGs</span></td></tr>
+        <tr><td>Global Diplomacy: Modern World</td><td>Univ. of London &amp; SOAS</td><td>2024</td><td><span class="cbadge">Diplomacy</span><span class="cbadge">Global Governance</span><span class="cbadge">Multilateralism</span></td></tr>
+        <tr><td>Conflict Analysis</td><td>US Institute of Peace</td><td>2021</td><td><span class="cbadge">Conflict Frameworks</span><span class="cbadge">Peacebuilding</span></td></tr>
+        <tr><td>Siemens Mobility PM Simulation</td><td>Siemens / Forage</td><td>2026</td><td><span class="cbadge">Project Management</span><span class="cbadge">Sustainability Ops</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- VOLUNTEERING -->
+  <div class="sec">
+    <div class="sec-hd"><div class="sec-lbl">Volunteering &amp; Leadership</div><div class="sec-rule"></div></div>
+    <div class="two">
+      <div class="entry">
+        <div class="e-hdr">
+          <div class="e-role" style="font-size:10.5pt;">Social Media Manager</div>
+          <div class="e-date">2020 – 2021</div>
+        </div>
+        <div class="e-org">GirlUp Delhi · UN Foundation</div>
+        <ul class="b">
+          <li>Designed gender equity campaigns aligned with <strong>UN SDG 5 &amp; SDG 16</strong>, achieving <strong>40% growth</strong> in digital engagement through strategic advocacy content.</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="e-hdr">
+          <div class="e-role" style="font-size:10.5pt;">Product Designer · Enactus</div>
+          <div class="e-date">2020 – 2021</div>
+        </div>
+        <div class="e-org">Enactus Gargi · Project Rachna</div>
+        <ul class="b">
+          <li>Redesigned social enterprise product strategy and conducted market analysis for underserved community impact.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="cv-footer">
+    <span>References available upon request</span>
+    <span>
+      <a href="https://www.linkedin.com/in/anjalitripathi1304/">linkedin.com/in/anjalitripathi1304</a>
+      &nbsp;·&nbsp;
+      <a href="https://quiet-buzzard.super.site/">quiet-buzzard.super.site</a>
+    </span>
+  </div>
+</div>
+</div>
+
+<!-- DOWNLOAD -->
+<div id="dl-bar">
+  <button id="dl-btn" onclick="generateDocx()">⬇&nbsp;&nbsp;Download as Word (.docx)</button>
+  <div id="dl-status"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/docx/8.5.0/docx.umd.min.js"></script>
+<script>
+async function generateDocx(){
+  const btn=document.getElementById('dl-btn');
+  const st=document.getElementById('dl-status');
+  btn.disabled=true;btn.textContent='Generating…';st.textContent='Building document…';
+  try{
+    const {Document,Packer,Paragraph,TextRun,Table,TableRow,TableCell,
+      WidthType,BorderStyle,AlignmentType,ShadingType,VerticalAlign,
+      convertInchesToTwip}=docx;
+    const G='142B1E',LG='4A7A5A',PG='F0F7F2';
+
+    const sHead=t=>[new Paragraph({
+      children:[new TextRun({text:t.toUpperCase(),bold:true,color:G,size:17,font:'Calibri',characterSpacing:80})],
+      spacing:{before:180,after:60},
+      border:{bottom:{color:LG,style:BorderStyle.SINGLE,size:4}}
+    })];
+
+    const eHead=(r,d)=>new Paragraph({
+      children:[new TextRun({text:r,bold:true,size:22,font:'Georgia',color:'1A1A1A'}),
+        new TextRun({text:'   '+d,size:16,color:LG,font:'Calibri'})],
+      spacing:{before:100,after:25}
+    });
+    const eOrg=(o,l)=>new Paragraph({
+      children:[new TextRun({text:o,bold:true,size:17,color:LG,font:'Calibri'}),
+        l?new TextRun({text:'  ·  '+l,italics:true,size:16,color:'999999',font:'Calibri'}):new TextRun('')],
+      spacing:{after:35}
+    });
+    const bul=t=>new Paragraph({
+      children:[new TextRun({text:t,size:17,font:'Calibri'})],
+      bullet:{level:0},spacing:{after:35}
+    });
+
+    const certRows=[
+      ['Introduction to ESG','LinkedIn Learning','2024','ESG Frameworks · Disclosure · Governance'],
+      ['Net Zero 101','Net Zero Cert. Programme','2026','Net-Zero · Decarbonisation · Climate Strategy'],
+      ['Sustainability & Corporate ESG','Skill India / NSDC','2024','Corporate ESG · CSR · BRSR'],
+      ['TATA ESG Job Simulation','Tata Group / Forage','2026','ESG Analysis · Reporting · BRSR'],
+      ['BCG Social Impact Simulation','BCG / Forage','2026','Social Impact · ESG Consulting · Strategy'],
+      ['Climate Change Negotiations & Health','UN CC:Learn','2021','Climate Policy · UNFCCC · SDGs'],
+      ['Global Diplomacy: Modern World','Univ. of London & SOAS','2024','Diplomacy · Global Governance · Multilateralism'],
+      ['Conflict Analysis','US Institute of Peace','2021','Conflict Frameworks · Peacebuilding · Risk'],
+      ['Siemens Mobility PM Simulation','Siemens / Forage','2026','Project Management · Sustainability Ops'],
+    ];
+
+    const doc=new Document({
+      sections:[{
+        properties:{page:{margin:{top:convertInchesToTwip(0.75),bottom:convertInchesToTwip(0.75),left:convertInchesToTwip(0.9),right:convertInchesToTwip(0.9)}}},
+        children:[
+          new Paragraph({children:[new TextRun({text:'ANJALI TRIPATHI',bold:true,size:52,font:'Georgia',color:G,characterSpacing:50})],spacing:{after:25}}),
+          new Paragraph({children:[new TextRun({text:'She / Her  ·  ESG & Sustainability  ·  Climate Policy  ·  Conflict, Governance & Development',italics:true,size:18,color:LG,font:'Calibri'})],spacing:{after:40}}),
+          new Paragraph({
+            children:[
+              new TextRun({text:'ahnjhali@gmail.com',size:17,color:G,font:'Calibri'}),
+              new TextRun({text:'   |   +91 9773861423',size:17,font:'Calibri'}),
+              new TextRun({text:'   |   linkedin.com/in/anjalitripathi1304',size:17,color:G,font:'Calibri'}),
+              new TextRun({text:'   |   quiet-buzzard.super.site',size:17,color:G,font:'Calibri'}),
+              new TextRun({text:'   |   New Delhi, India',size:17,font:'Calibri'}),
+            ],
+            spacing:{after:80},
+            border:{bottom:{color:G,style:BorderStyle.SINGLE,size:8}}
+          }),
+          new Paragraph({spacing:{after:60}}),
+          ...sHead('Professional Profile'),
+          new Paragraph({children:[new TextRun({text:'Postgraduate analyst with an M.A. in Conflict Management & Development (BHU, First Division with Distinction, CGPA 8.10/10) specialising at the intersection of ESG governance, climate policy, political risk, and sustainable development. Certified across ESG, Net-Zero, and social impact frameworks by LinkedIn Learning, Skill India, Tata, BCG, and the UN. Conducted original primary field research at Rohingya refugee camps in Delhi producing policy-grade insights on migration, gender, and state response. Brings a structured, evidence-driven approach to translating complex geopolitical and environmental data into actionable ESG briefs, sustainability disclosures, and stakeholder narratives.',size:17,font:'Calibri'})],alignment:AlignmentType.JUSTIFIED,spacing:{after:80}}),
+          ...sHead('Education'),
+          eHead('M.A. — Conflict Management & Development','Dec 2022 – Dec 2024'),
+          eOrg('Banaras Hindu University, Malaviya Centre for Peace Research','CGPA 8.10/10 · First Division with Distinction'),
+          bul('Specialised in ESG-adjacent disciplines: International Conflict Resolution, Gender & Development, Environmental Conflict, South Asian Security — SGPAs: 7.40 → 8.80 → 9.00 → 9.00.'),
+          bul('Trained in OSINT, stakeholder analysis, PMESII-PT, PESTLE, scenario building, and comparative institutional frameworks.'),
+          new Paragraph({children:[new TextRun({text:'Dissertation: ',bold:true,size:17,font:'Calibri',color:G}),new TextRun({text:'"The Era of the Homeless: A Perpetual Exodus — Mapping Gendered Trajectories in Post-Conflict Migration, India\'s Refugee Framework Gaps & Policy Recommendations for Sustainable Integration." Fieldwork: Rohingya camps, Delhi. Supervisor: Dr. Manoj Mishra, BHU.',italics:true,size:17,font:'Calibri'})],spacing:{after:60},indent:{left:convertInchesToTwip(0.15)}}),
+          eHead('B.A. — Political Science & History','Jan 2019 – Jul 2022'),
+          eOrg('Gargi College, University of Delhi','CGPA 7.455 · First Division'),
+          bul('Key courses: IR, Conflict & Peace Building, Public Policy, Comparative Governance, Indian Government & Politics.'),
+          bul('Editorial Board member; Content Ambassador, Voices Magazine; Visual Designer, EcoBuzz Economics Magazine.'),
+          eHead('CBSE XII — Humanities','2019'),
+          eOrg('Army Public School, Hisar','92.00% overall — Political Science 99% · English Core 98% · Psychology 87%'),
+          eHead('CBSE X','2016'),
+          eOrg('Army Public School, Hisar','CGPA 9.8/10 · Grade A across all scholastic and co-scholastic areas'),
+          new Paragraph({spacing:{after:60}}),
+          ...sHead('Professional Experience'),
+          eHead('Research Analyst · Part-Time','Aug – Sep 2022'),
+          eOrg('Tech4Planet Solutions Pvt. Ltd.','Remote'),
+          bul('Analysed public policy datasets and governance indicators to identify sustainability-linked trends; translated regulatory developments into ESG-aligned recommendations for client decision-making.'),
+          bul('Produced research summaries integrating legislative monitoring with strategic policy assessment for responsible business practice.'),
+          eHead('Research Intern','Nov – Dec 2022'),
+          eOrg('Office of Durgesh Pathak, MLA','New Delhi (Hybrid)'),
+          bul('Conducted political risk analysis and voter demographics research; prepared structured policy documentation and maintained research databases with analytical rigour.'),
+          eHead('Student Coordinator','Sep 2021 – Apr 2022'),
+          eOrg('Navadrishti Association, Gargi College','New Delhi'),
+          bul('Coordinated institutional communications and academic events for inclusion-focused governance and social equity initiatives; facilitated cross-stakeholder collaboration.'),
+          eHead('Civil Services Exam Preparation · Self-Directed','Jul 2024 – Mar 2026'),
+          eOrg('New Delhi',''),
+          bul('Built advanced competency in public policy, constitutional frameworks, international relations, and geopolitics — directly applicable to ESG advisory and consulting.'),
+          new Paragraph({spacing:{after:60}}),
+          ...sHead('Certifications & Professional Development'),
+          new Table({
+            width:{size:100,type:WidthType.PERCENTAGE},
+            rows:[
+              new TableRow({tableHeader:true,children:[['Certification','33%'],['Institution','24%'],['Year','8%'],['Competency Tags','35%']].map(([t,w])=>new TableCell({
+                width:{size:parseInt(w),type:WidthType.PERCENTAGE},
+                shading:{type:ShadingType.SOLID,color:G},
+                children:[new Paragraph({children:[new TextRun({text:t,bold:true,color:'FFFFFF',size:15,font:'Calibri'})]})]
+              }))}),
+              ...certRows.map((r,i)=>new TableRow({children:r.map(c=>new TableCell({
+                shading:i%2===0?undefined:{type:ShadingType.SOLID,color:'F6FBF7'},
+                children:[new Paragraph({children:[new TextRun({text:c,size:16,font:'Calibri'})],spacing:{before:35,after:35}})]
+              }))}))
+            ]
+          }),
+          new Paragraph({spacing:{after:60}}),
+          ...sHead('Volunteering & Leadership'),
+          eHead('Social Media Manager — GirlUp Delhi · UN Foundation','Aug 2020 – Apr 2021'),
+          bul('Designed gender equity campaigns aligned with UN SDG 5 & SDG 16, achieving 40% growth in digital engagement through strategic advocacy content on Canva.'),
+          eHead('Product Designer — Enactus Gargi, Project Rachna','Aug 2020 – Jul 2021'),
+          bul('Redesigned social enterprise product strategy; conducted market analysis and developed human-centred design solutions for underserved communities.'),
+          new Paragraph({spacing:{after:60}}),
+          ...sHead('Languages'),
+          new Paragraph({children:[new TextRun({text:'English  ',bold:true,size:17,font:'Calibri'}),new TextRun({text:'Full Professional Proficiency     ',italics:true,size:16,font:'Calibri',color:'666666'}),new TextRun({text:'Hindi  ',bold:true,size:17,font:'Calibri'}),new TextRun({text:'Professional Working Proficiency',italics:true,size:16,font:'Calibri',color:'666666'})],spacing:{after:60}}),
+          new Paragraph({
+            children:[new TextRun({text:'References available upon request  ·  linkedin.com/in/anjalitripathi1304  ·  quiet-buzzard.super.site',size:16,italics:true,color:'888888',font:'Calibri'})],
+            alignment:AlignmentType.CENTER,
+            border:{top:{color:LG,style:BorderStyle.SINGLE,size:4}},
+            spacing:{before:80}
+          })
+        ]
+      }]
+    });
+    const blob=await Packer.toBlob(doc);
+    const url=URL.createObjectURL(blob);
+    const a=document.createElement('a');a.href=url;a.download='Anjali_Tripathi_ESG_CV.docx';
+    document.body.appendChild(a);a.click();document.body.removeChild(a);URL.revokeObjectURL(url);
+    btn.disabled=false;btn.textContent='⬇  Download as Word (.docx)';st.textContent='✓ Downloaded — Anjali_Tripathi_ESG_CV.docx';
+  }catch(e){
+    console.error(e);btn.disabled=false;btn.textContent='⬇  Download as Word (.docx)';st.textContent='Error. Please try again.';
+  }
+}
+</script>
+</body>
+</html>
